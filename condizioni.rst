@@ -73,7 +73,10 @@ b\)
 c\) 
    di impegnarsi al pieno rispetto del principio di privacy by design e
    di minimizzazione dei dati, limitando la richiesta di dati al set
-   minimo necessario per l’erogazione di ciascun servizio;
+   minimo necessario per l’erogazione di ciascun servizio, nonché a
+   gestire, secondo quanto previsto dai manuali tecnici, l’eventuale
+   assenza degli attributi non noti, o noti solo parzialmente,
+   all’Identity Provider;
 
 d\) 
    attenersi alle disposizioni contenute nel Manuale Tecnico SAML e nel
